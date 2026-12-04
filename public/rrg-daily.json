@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-03 21:08 UTC",
+  "updated": "2026-12-04 10:47 UTC",
   "timeframe": "daily",
   "sectors": [
     {
       "ticker": "XLK",
       "name": "Technology",
       "current": {
-        "rs_ratio": 101.28,
-        "rs_momentum": 101.26
+        "rs_ratio": 101.29,
+        "rs_momentum": 101.27
       },
       "tail": [
         {
@@ -67,8 +67,8 @@
         },
         {
           "date": "2026-12-03",
-          "rs_ratio": 101.28,
-          "rs_momentum": 101.26
+          "rs_ratio": 101.29,
+          "rs_momentum": 101.27
         }
       ]
     },
@@ -76,8 +76,8 @@
       "ticker": "XLF",
       "name": "Financials",
       "current": {
-        "rs_ratio": 98.28,
-        "rs_momentum": 99.16
+        "rs_ratio": 98.3,
+        "rs_momentum": 99.18
       },
       "tail": [
         {
@@ -137,8 +137,8 @@
         },
         {
           "date": "2026-12-03",
-          "rs_ratio": 98.28,
-          "rs_momentum": 99.16
+          "rs_ratio": 98.3,
+          "rs_momentum": 99.18
         }
       ]
     },
@@ -146,8 +146,8 @@
       "ticker": "XLV",
       "name": "Health Care",
       "current": {
-        "rs_ratio": 98.89,
-        "rs_momentum": 99.75
+        "rs_ratio": 98.91,
+        "rs_momentum": 99.76
       },
       "tail": [
         {
@@ -207,8 +207,8 @@
         },
         {
           "date": "2026-12-03",
-          "rs_ratio": 98.89,
-          "rs_momentum": 99.75
+          "rs_ratio": 98.91,
+          "rs_momentum": 99.76
         }
       ]
     },
@@ -216,8 +216,8 @@
       "ticker": "XLE",
       "name": "Energy",
       "current": {
-        "rs_ratio": 99.77,
-        "rs_momentum": 98.92
+        "rs_ratio": 99.79,
+        "rs_momentum": 98.94
       },
       "tail": [
         {
@@ -277,8 +277,8 @@
         },
         {
           "date": "2026-12-03",
-          "rs_ratio": 99.77,
-          "rs_momentum": 98.92
+          "rs_ratio": 99.79,
+          "rs_momentum": 98.94
         }
       ]
     },
@@ -286,8 +286,8 @@
       "ticker": "XLI",
       "name": "Industrials",
       "current": {
-        "rs_ratio": 102.26,
-        "rs_momentum": 99.77
+        "rs_ratio": 102.27,
+        "rs_momentum": 99.78
       },
       "tail": [
         {
@@ -347,8 +347,8 @@
         },
         {
           "date": "2026-12-03",
-          "rs_ratio": 102.26,
-          "rs_momentum": 99.77
+          "rs_ratio": 102.27,
+          "rs_momentum": 99.78
         }
       ]
     },
@@ -357,7 +357,7 @@
       "name": "Communication Services",
       "current": {
         "rs_ratio": 100.41,
-        "rs_momentum": 98.15
+        "rs_momentum": 98.16
       },
       "tail": [
         {
@@ -418,7 +418,7 @@
         {
           "date": "2026-12-03",
           "rs_ratio": 100.41,
-          "rs_momentum": 98.15
+          "rs_momentum": 98.16
         }
       ]
     },
@@ -426,8 +426,8 @@
       "ticker": "XLY",
       "name": "Consumer Discretionary",
       "current": {
-        "rs_ratio": 100.38,
-        "rs_momentum": 98.92
+        "rs_ratio": 100.4,
+        "rs_momentum": 98.95
       },
       "tail": [
         {
@@ -487,8 +487,8 @@
         },
         {
           "date": "2026-12-03",
-          "rs_ratio": 100.38,
-          "rs_momentum": 98.92
+          "rs_ratio": 100.4,
+          "rs_momentum": 98.95
         }
       ]
     },
@@ -496,8 +496,8 @@
       "ticker": "XLP",
       "name": "Consumer Staples",
       "current": {
-        "rs_ratio": 99.33,
-        "rs_momentum": 99.82
+        "rs_ratio": 99.35,
+        "rs_momentum": 99.84
       },
       "tail": [
         {
@@ -557,8 +557,8 @@
         },
         {
           "date": "2026-12-03",
-          "rs_ratio": 99.33,
-          "rs_momentum": 99.82
+          "rs_ratio": 99.35,
+          "rs_momentum": 99.84
         }
       ]
     },
@@ -636,8 +636,8 @@
       "ticker": "XLRE",
       "name": "Real Estate",
       "current": {
-        "rs_ratio": 99.39,
-        "rs_momentum": 100.11
+        "rs_ratio": 99.37,
+        "rs_momentum": 100.09
       },
       "tail": [
         {
@@ -697,8 +697,8 @@
         },
         {
           "date": "2026-12-03",
-          "rs_ratio": 99.39,
-          "rs_momentum": 100.11
+          "rs_ratio": 99.37,
+          "rs_momentum": 100.09
         }
       ]
     },
@@ -706,8 +706,8 @@
       "ticker": "XLU",
       "name": "Utilities",
       "current": {
-        "rs_ratio": 100.52,
-        "rs_momentum": 100.09
+        "rs_ratio": 100.55,
+        "rs_momentum": 100.12
       },
       "tail": [
         {
@@ -767,8 +767,8 @@
         },
         {
           "date": "2026-12-03",
-          "rs_ratio": 100.52,
-          "rs_momentum": 100.09
+          "rs_ratio": 100.55,
+          "rs_momentum": 100.12
         }
       ]
     }
