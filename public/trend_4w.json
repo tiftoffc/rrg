@@ -1,25 +1,73 @@
 {
-  "updated": "2026-12-25 01:40 UTC",
+  "updated": "2026-12-26 01:33 UTC",
   "sectors": [
+    {
+      "sector": "Health Care",
+      "ticker": "XLV",
+      "quadrant": "Leading",
+      "rs_ratio": 100.3,
+      "rs_momentum": 100.0,
+      "avg_rsl": 1.1,
+      "top_tickers": [
+        {
+          "ticker": "MRNA",
+          "rsl": 1.56
+        },
+        {
+          "ticker": "BIIB",
+          "rsl": 1.3
+        },
+        {
+          "ticker": "REGN",
+          "rsl": 1.28
+        }
+      ],
+      "score": 66,
+      "einsch\u00e4tzung": "Neutral / Watch"
+    },
+    {
+      "sector": "Financials",
+      "ticker": "XLF",
+      "quadrant": "Leading",
+      "rs_ratio": 100.26,
+      "rs_momentum": 100.03,
+      "avg_rsl": 1.0,
+      "top_tickers": [
+        {
+          "ticker": "CBOE",
+          "rsl": 1.21
+        },
+        {
+          "ticker": "NDAQ",
+          "rsl": 1.18
+        },
+        {
+          "ticker": "V",
+          "rsl": 1.16
+        }
+      ],
+      "score": 51,
+      "einsch\u00e4tzung": "Untergewichten"
+    },
     {
       "sector": "Industrials",
       "ticker": "XLI",
       "quadrant": "Leading",
-      "rs_ratio": 101.02,
-      "rs_momentum": 100.1,
+      "rs_ratio": 100.96,
+      "rs_momentum": 100.02,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
           "ticker": "BR",
-          "rsl": 1.16
+          "rsl": 1.17
         },
         {
           "ticker": "VLTO",
-          "rsl": 1.14
+          "rsl": 1.15
         },
         {
           "ticker": "ADP",
-          "rsl": 1.13
+          "rsl": 1.15
         }
       ],
       "score": 51,
@@ -29,117 +77,69 @@
       "sector": "Energy",
       "ticker": "XLE",
       "quadrant": "Improving",
-      "rs_ratio": 99.58,
-      "rs_momentum": 100.82,
+      "rs_ratio": 99.6,
+      "rs_momentum": 100.84,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
           "ticker": "LNG",
-          "rsl": 1.1
+          "rsl": 1.12
         },
         {
           "ticker": "TRGP",
-          "rsl": 1.09
+          "rsl": 1.11
         },
         {
           "ticker": "KMI",
-          "rsl": 1.06
+          "rsl": 1.07
         }
       ],
       "score": 40,
       "einsch\u00e4tzung": "Untergewichten"
     },
     {
-      "sector": "Health Care",
-      "ticker": "XLV",
-      "quadrant": "Weakening",
-      "rs_ratio": 100.27,
-      "rs_momentum": 99.97,
-      "avg_rsl": 1.1,
-      "top_tickers": [
-        {
-          "ticker": "MRNA",
-          "rsl": 1.58
-        },
-        {
-          "ticker": "BIIB",
-          "rsl": 1.29
-        },
-        {
-          "ticker": "REGN",
-          "rsl": 1.28
-        }
-      ],
-      "score": 35,
-      "einsch\u00e4tzung": "Untergewichten"
-    },
-    {
       "sector": "Communication Services",
       "ticker": "XLC",
       "quadrant": "Weakening",
-      "rs_ratio": 101.79,
-      "rs_momentum": 99.85,
+      "rs_ratio": 101.86,
+      "rs_momentum": 99.9,
       "avg_rsl": 1.1,
       "top_tickers": [
         {
           "ticker": "APP",
-          "rsl": 1.36
+          "rsl": 1.38
         },
         {
           "ticker": "CHTR",
-          "rsl": 1.31
+          "rsl": 1.35
         },
         {
           "ticker": "DIS",
-          "rsl": 1.24
+          "rsl": 1.25
         }
       ],
       "score": 35,
-      "einsch\u00e4tzung": "Untergewichten"
-    },
-    {
-      "sector": "Financials",
-      "ticker": "XLF",
-      "quadrant": "Weakening",
-      "rs_ratio": 100.2,
-      "rs_momentum": 99.96,
-      "avg_rsl": 1.0,
-      "top_tickers": [
-        {
-          "ticker": "CBOE",
-          "rsl": 1.21
-        },
-        {
-          "ticker": "NDAQ",
-          "rsl": 1.17
-        },
-        {
-          "ticker": "CME",
-          "rsl": 1.15
-        }
-      ],
-      "score": 20,
       "einsch\u00e4tzung": "Untergewichten"
     },
     {
       "sector": "Real Estate",
       "ticker": "XLRE",
       "quadrant": "Weakening",
-      "rs_ratio": 100.96,
-      "rs_momentum": 99.67,
+      "rs_ratio": 101.03,
+      "rs_momentum": 99.77,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
           "ticker": "CCI",
-          "rsl": 1.16
+          "rsl": 1.18
         },
         {
           "ticker": "AMT",
-          "rsl": 1.14
+          "rsl": 1.15
         },
         {
           "ticker": "WELL",
-          "rsl": 1.11
+          "rsl": 1.12
         }
       ],
       "score": 19,
@@ -155,15 +155,15 @@
       "top_tickers": [
         {
           "ticker": "AWK",
-          "rsl": 1.1
-        },
-        {
-          "ticker": "CEG",
-          "rsl": 1.06
+          "rsl": 1.11
         },
         {
           "ticker": "WEC",
-          "rsl": 1.06
+          "rsl": 1.07
+        },
+        {
+          "ticker": "ED",
+          "rsl": 1.07
         }
       ],
       "score": 19,
@@ -173,13 +173,13 @@
       "sector": "Consumer Discretionary",
       "ticker": "XLY",
       "quadrant": "Weakening",
-      "rs_ratio": 100.68,
-      "rs_momentum": 99.35,
+      "rs_ratio": 100.63,
+      "rs_momentum": 99.27,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
           "ticker": "SN",
-          "rsl": 1.24
+          "rsl": 1.29
         },
         {
           "ticker": "CVNA",
@@ -187,7 +187,7 @@
         },
         {
           "ticker": "DPZ",
-          "rsl": 1.14
+          "rsl": 1.16
         }
       ],
       "score": 18,
@@ -197,21 +197,21 @@
       "sector": "Consumer Staples",
       "ticker": "XLP",
       "quadrant": "Weakening",
-      "rs_ratio": 100.25,
-      "rs_momentum": 99.59,
+      "rs_ratio": 100.24,
+      "rs_momentum": 99.58,
       "avg_rsl": 1.0,
       "top_tickers": [
+        {
+          "ticker": "PG",
+          "rsl": 1.14
+        },
         {
           "ticker": "DLTR",
           "rsl": 1.14
         },
         {
-          "ticker": "PG",
-          "rsl": 1.13
-        },
-        {
           "ticker": "KR",
-          "rsl": 1.11
+          "rsl": 1.12
         }
       ],
       "score": 18,
@@ -221,8 +221,8 @@
       "sector": "Materials",
       "ticker": "XLB",
       "quadrant": "Lagging",
-      "rs_ratio": 99.74,
-      "rs_momentum": 99.91,
+      "rs_ratio": 99.76,
+      "rs_momentum": 99.92,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
@@ -245,8 +245,8 @@
       "sector": "Technology",
       "ticker": "XLK",
       "quadrant": "Lagging",
-      "rs_ratio": 99.49,
-      "rs_momentum": 99.91,
+      "rs_ratio": 99.44,
+      "rs_momentum": 99.86,
       "avg_rsl": null,
       "top_tickers": [],
       "score": 2,
