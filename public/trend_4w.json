@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01 02:03 UTC",
+  "updated": "2027-01-02 02:09 UTC",
   "sectors": [
     {
       "sector": "Health Care",
       "ticker": "XLV",
       "quadrant": "Leading",
-      "rs_ratio": 100.37,
-      "rs_momentum": 100.11,
+      "rs_ratio": 100.42,
+      "rs_momentum": 100.17,
       "avg_rsl": 1.1,
       "top_tickers": [
         {
@@ -29,8 +29,8 @@
       "sector": "Energy",
       "ticker": "XLE",
       "quadrant": "Leading",
-      "rs_ratio": 100.08,
-      "rs_momentum": 100.65,
+      "rs_ratio": 100.32,
+      "rs_momentum": 100.94,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
@@ -46,15 +46,15 @@
           "rsl": 1.08
         }
       ],
-      "score": 54,
-      "einsch\u00e4tzung": "Untergewichten"
+      "score": 55,
+      "einsch\u00e4tzung": "Neutral / Watch"
     },
     {
       "sector": "Technology",
       "ticker": "XLK",
       "quadrant": "Improving",
-      "rs_ratio": 99.56,
-      "rs_momentum": 100.39,
+      "rs_ratio": 99.48,
+      "rs_momentum": 100.29,
       "avg_rsl": null,
       "top_tickers": [],
       "score": 34,
@@ -64,8 +64,8 @@
       "sector": "Communication Services",
       "ticker": "XLC",
       "quadrant": "Weakening",
-      "rs_ratio": 101.3,
-      "rs_momentum": 99.52,
+      "rs_ratio": 101.36,
+      "rs_momentum": 99.56,
       "avg_rsl": 1.1,
       "top_tickers": [
         {
@@ -85,35 +85,11 @@
       "einsch\u00e4tzung": "Untergewichten"
     },
     {
-      "sector": "Industrials",
-      "ticker": "XLI",
-      "quadrant": "Weakening",
-      "rs_ratio": 100.99,
-      "rs_momentum": 99.7,
-      "avg_rsl": 1.0,
-      "top_tickers": [
-        {
-          "ticker": "ADP",
-          "rsl": 1.15
-        },
-        {
-          "ticker": "BR",
-          "rsl": 1.15
-        },
-        {
-          "ticker": "VLTO",
-          "rsl": 1.14
-        }
-      ],
-      "score": 19,
-      "einsch\u00e4tzung": "Untergewichten"
-    },
-    {
       "sector": "Consumer Staples",
       "ticker": "XLP",
       "quadrant": "Weakening",
-      "rs_ratio": 100.19,
-      "rs_momentum": 99.75,
+      "rs_ratio": 100.28,
+      "rs_momentum": 99.86,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
@@ -129,15 +105,15 @@
           "rsl": 1.11
         }
       ],
-      "score": 19,
+      "score": 20,
       "einsch\u00e4tzung": "Untergewichten"
     },
     {
       "sector": "Financials",
       "ticker": "XLF",
       "quadrant": "Weakening",
-      "rs_ratio": 100.22,
-      "rs_momentum": 99.57,
+      "rs_ratio": 100.19,
+      "rs_momentum": 99.53,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
@@ -157,11 +133,35 @@
       "einsch\u00e4tzung": "Untergewichten"
     },
     {
+      "sector": "Industrials",
+      "ticker": "XLI",
+      "quadrant": "Weakening",
+      "rs_ratio": 100.74,
+      "rs_momentum": 99.3,
+      "avg_rsl": 1.0,
+      "top_tickers": [
+        {
+          "ticker": "ADP",
+          "rsl": 1.15
+        },
+        {
+          "ticker": "BR",
+          "rsl": 1.15
+        },
+        {
+          "ticker": "VLTO",
+          "rsl": 1.14
+        }
+      ],
+      "score": 18,
+      "einsch\u00e4tzung": "Untergewichten"
+    },
+    {
       "sector": "Consumer Discretionary",
       "ticker": "XLY",
       "quadrant": "Weakening",
-      "rs_ratio": 100.59,
-      "rs_momentum": 99.54,
+      "rs_ratio": 100.61,
+      "rs_momentum": 99.59,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
@@ -184,8 +184,8 @@
       "sector": "Real Estate",
       "ticker": "XLRE",
       "quadrant": "Weakening",
-      "rs_ratio": 100.8,
-      "rs_momentum": 99.26,
+      "rs_ratio": 100.72,
+      "rs_momentum": 99.13,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
@@ -209,7 +209,7 @@
       "ticker": "XLU",
       "quadrant": "Weakening",
       "rs_ratio": 100.48,
-      "rs_momentum": 99.43,
+      "rs_momentum": 99.42,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
@@ -232,8 +232,8 @@
       "sector": "Materials",
       "ticker": "XLB",
       "quadrant": "Lagging",
-      "rs_ratio": 99.72,
-      "rs_momentum": 99.76,
+      "rs_ratio": 99.82,
+      "rs_momentum": 99.89,
       "avg_rsl": 1.0,
       "top_tickers": [
         {
@@ -249,7 +249,7 @@
           "rsl": 1.05
         }
       ],
-      "score": 4,
+      "score": 5,
       "einsch\u00e4tzung": "Untergewichten"
     }
   ]
